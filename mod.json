@@ -11,8 +11,9 @@
   "mod_dependencies": [
     {
       "repo_url": "https://github.com/Chiv2-Community/Unchained-Mods",
-      "version": "0.1.0"
+      "version": ">=0.1.0"
     }
   ],
-  "plugin_dependencies": []
+  "plugin_dependencies": [],
+  "version": "0.1.1"
 }
