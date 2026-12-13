@@ -1,7 +1,7 @@
-site_name: __NAME__
-site_description: __DESCRIPTION__
-site_url: __SITE_URL__
-repo_url: __REPO_URL__
+site_name: NihiCore
+site_description: Libraries, gamemodes and actors for Chivalry 2 Modding
+site_url: https://Knutschbert.github.io/NihiCore/
+repo_url: https://github.com/Knutschbert/NihiCore
 edit_uri: edit/main/docs/
 
 

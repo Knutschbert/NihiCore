@@ -1,9 +1,9 @@
 {
   "$schema": "https://raw.githubusercontent.com/Chiv2-Community/zero-infra-mod-registry/v1/schemas/mod.schema.json",
-  "name": "__NAME__",
-  "description": "__DESCRIPTION__",
+  "name": "NihiCore",
+  "description": "Libraries, gamemodes and actors for Chivalry 2 Modding",
   "authors": [
-    "__OWNER__"
+    "Knutschbert"
   ],
   "icon_url": null,
   "image_urls": [],
